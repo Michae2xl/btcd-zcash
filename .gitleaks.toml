@@ -1,0 +1,13 @@
+[allowlist]
+description = "Allow public crypto test vectors and documentation examples"
+paths = [
+  '''^\.gemini/styleguide\.md$''',
+  '''^docs/code_formatting_rules\.md$''',
+  '''^btcec/ecdsa/bench_test\.go$''',
+  '''^btcec/schnorr/signature_test\.go$''',
+  '''^btcutil/bloom/filter_test\.go$''',
+  '''^btcutil/hdkeychain/doc\.go$''',
+  '''^btcutil/hdkeychain/extendedkey_test\.go$''',
+  '''^btcutil/psbt/psbt_test\.go$''',
+  '''^txscript/bench_test\.go$''',
+]
